@@ -1,4 +1,4 @@
-# BMS
+# [BMS](https://en.wikipedia.org/wiki/Be-Music_Source)
 Plain text. Contains a header field and a main data field.
 
 Header format: `#[definition_setter] [definer]`
@@ -27,5 +27,5 @@ Each section starts with "[section header]", and contains "key: value" pairs or 
 
 Each note is in format `x,y,time,type,hitSound,objectParams,hitSample`.
 
-# Stepmania
+# [Stepmania](https://github.com/stepmania/stepmania/wiki/sm)
 Yet another plain text format with header and note data.
