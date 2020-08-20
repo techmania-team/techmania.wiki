@@ -22,6 +22,6 @@ For lane 2, press any of: `asdfghjkl;'`, or `456` on the numpad.
 
 For lane 3, press any of: `zxcvbnm,./`, or `123` on the numpad.
 
-# KM
+# KM (Keys + Mouse)
 
-KM is short for "Keys + Mouse". For Basic Notes, simply click them; other types of notes (not available yet) may require the keyboard. Touches do not count.
+For Basic Notes, simply click them; certain other types of notes (not available yet) require the keyboard. Touches do not count.
