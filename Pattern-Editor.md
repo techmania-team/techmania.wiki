@@ -9,6 +9,14 @@
   * [Track Setup](#Track-Setup)
   * [Pattern Setup](#Pattern-Setup)
 * [Pattern Editor](#Pattern-Editor)
+  * [Edit](#Edit)
+  * [Scans and Lanes](#Scans-and-Lanes)
+  * [Note Type](#Note-Type)
+  * [Timing](#Timing)
+  * [Keysounds](#Keysounds)
+  * [Markers](#Markers)
+  * [Workspace](#Workspace)
+  * [Play Button](#Play-Button)
 
 # Terminologies
 
