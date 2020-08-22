@@ -24,4 +24,4 @@ For lane 3, press any of: `zxcvbnm,./`, or `123` on the numpad.
 
 # KM (Keys + Mouse)
 
-For Basic Notes, simply click them; certain other types of notes (not available yet) require the keyboard. Touches do not count.
+For Basic Notes, simply click them; certain other types of notes (will be added in a later version) will require the keyboard. Touches do not count.
