@@ -2,7 +2,7 @@
 
 ### Track
 
-A collection of different patterns on the same song. Equivalent to "song" or "beatmap" in other rhythm games. In fact I'm considering renaming this term to "beatmap".
+A collection of different patterns on the same song. Equivalent to "song" or "beatmap" in other rhythm games. In fact I'm considering renaming this term to "beatmap", to avoid confusion with audio tracks.
 
 ### Pattern
 
@@ -19,3 +19,17 @@ TECHMANIA does not use the term "measure" or "bar".
 ### Pulse
 
 This term is hidden to players and pattern makers, but is visible in the track files. A pulse is simply 1/240 of a beat. Under the hood, the temporal positions of all notes are expressed in integer pulses.
+
+# File and Folder Structure
+
+The track folder is located in the same folder as TECHMANIA.exe, named `Tracks`. Each subfolder in `Tracks` correspond to one track. Each track folder contains all resource files, as well as a `track.tech` file that contains the patterns and metadata.
+
+# Track and Pattern Setup
+
+Click "Editor" in the main menu to enter the editor. There are a few screens to go through before editing actual patterns.
+
+## Select Track
+
+## Track Setup
+
+## Pattern Setup
