@@ -32,7 +32,7 @@ Click "Editor" in the main menu to enter the editor. There are a few screens to 
 
 ## Select Track
 
-Select a track then click "Open >". Click the "New" button to create a new track.
+Select a track, then click "Open >". Click the "New" button to create a new track.
 
 From this point on, Save, Undo and Redo become available. You can use keyboard shortcuts (Ctrl-S, Ctrl-Z, Ctrl-Y) for these.
 
@@ -44,8 +44,58 @@ After opening a track, you move to the Track Setup screen. It has 3 parts.
 
 This panel lists all the audio, video and image files found in the track folder. All dropdowns from now on are based on this list, so you are encouraged to import all resources as soon as possible. Imported resources will be copied to the track folder.
 
-### Track Metadata (middle)
+### Track Metadata (Middle)
 
+A few options specific to the track, and are shared by all patterns inside it.
 
+* Preview track, Start time, End time
+
+Preview track is the audio file that will be played when the player selects this track and chooses a pattern. It will be played from Start time to End time, both in seconds.
+
+This feature is not implemented in Alpha 1.
+
+* Eyecatch image
+
+The icon that goes to the left of each track in track selection screens.
+
+* Background image
+
+The background image during loading. This will also be the background image during gameplay, if a background video is not specified.
+
+This feature is not implemented in Alpha 1.
+
+* Background video, Video start time
+
+The background video played during gameplay. If not set, the game will show the background image instead.
+
+"Video start time" refers to the delay between the start of a pattern's backing track, and the start of the background video. The video itself will always start from its beginning. In seconds. Can be negative, making the video start earlier than the backing track.
+
+This feature is not implemented in Alpha 1.
+
+### Pattern List (Right)
+
+The list of all patterns in the current track. Select one, then click "Open >" to move on to the Pattern Setup screen.
 
 ## Pattern Setup
+
+A few options specific to the selected pattern, not shared by other patterns. The resource panel from earlier is also visible, giving you one more chance to import resources. After you are done, click "Edit pattern >" to finally start editing the pattern.
+
+* Level
+
+Choose from 1 to 12.
+
+* Backing track
+
+The audio file that plays at the beginning of the pattern. Usually this should be the whole track, stripped of all keysounds. Some other rhythm games play this track as a hidden keysound; we don't do that here.
+
+* Time of first beat
+
+In seconds.
+
+* Initial BPM
+
+This can change in the middle of the pattern.
+
+* Beats per scan
+
+This cannot change in the middle of the pattern.
