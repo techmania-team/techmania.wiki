@@ -22,7 +22,9 @@ This term is hidden to players and pattern makers, but is visible in the track f
 
 # File and Folder Structure
 
-The track folder is located in the same folder as TECHMANIA.exe, named `Tracks`. Each subfolder in `Tracks` correspond to one track. Each track folder contains all resource files, as well as a `track.tech` file that contains the patterns and metadata.
+The track folder is located in the same folder as TECHMANIA.exe, named `Tracks`. Each subfolder in `Tracks` correspond to one track. Each track folder contains all resource files, as well as a `track.tech` file that contains the patterns and metadata. The content of `track.tech` is an object of type [TrackBase](https://github.com/macmillan333/techmania/blob/master/TECHMANIA/Assets/Scripts/Track.cs), serialized as JSON.
+
+By default, the folder of a track is named `<Artist> - <Title> - <creation time>`, but the name does not matter. The game reads in artist and title from `track.tech`, not the folder's name.
 
 # Track and Pattern Setup
 
@@ -30,6 +32,20 @@ Click "Editor" in the main menu to enter the editor. There are a few screens to 
 
 ## Select Track
 
+Select a track then click "Open >". Click the "New" button to create a new track.
+
+From this point on, Save, Undo and Redo become available. You can use keyboard shortcuts (Ctrl-S, Ctrl-Z, Ctrl-Y) for these.
+
 ## Track Setup
+
+After opening a track, you move to the Track Setup screen. It has 3 parts.
+
+### Resources (Left)
+
+This panel lists all the audio, video and image files found in the track folder. All dropdowns from now on are based on this list, so you are encouraged to import all resources as soon as possible. Imported resources will be copied to the track folder.
+
+### Track Metadata (middle)
+
+
 
 ## Pattern Setup
