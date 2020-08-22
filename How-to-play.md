@@ -14,7 +14,7 @@ Press any key corresponding to the lane the note is in.
 
 ![Keys](https://i.imgur.com/qE8bGW7.png)
 
-For lane 0, press any of: `~1234567890-=`, or `/*-` on the numpad.
+For lane 0, press any of: `` `1234567890-=``, or `/*-` on the numpad.
 
 For lane 1, press any of: `qwertyuiop[]\`, or `789` on the numpad.
 
