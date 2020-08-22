@@ -1,3 +1,15 @@
+* [Terminologies](#Terminologies)
+  * [Track](#Track)
+  * [Pattern](#Pattern)
+  * [Scan](#Scan)
+  * [Pulse](#Pulse)
+* [File and Folder Structure](#File-and-Folder-Structure)
+* [Track and Pattern Setup](#Track-and-Pattern-Setup)
+  * [Select Track](#Select-Track)
+  * [Track Setup](#Track-Setup)
+  * [Pattern Setup](#Pattern-Setup)
+* [Pattern Editor](#Pattern-Editor)
+
 # Terminologies
 
 ### Track
@@ -99,3 +111,7 @@ This can change in the middle of the pattern.
 * Beats per scan
 
 This cannot change in the middle of the pattern.
+
+# Pattern Editor
+
+WIP
