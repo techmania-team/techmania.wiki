@@ -114,4 +114,54 @@ This cannot change in the middle of the pattern.
 
 # Pattern Editor
 
-WIP
+![Pattern Editor Screenshot](https://i.imgur.com/P3n180r.png)
+
+## Edit
+
+* Select All (Ctrl-A): select all notes in the pattern.
+* Cut (Ctrl-X): cut all selected notes.
+* Copy (Ctrl-C): copy all selected notes.
+* Paste (Ctrl-V): paste previously cut/copied notes at the scanline. The timing of pasted notes are adjusted so that the leftmost note sits at the scanline. Pasting can fail if any pasted note collides with any existing note.
+* Delete (Delete key): delete all selected notes.
+
+## Scans and Lanes
+
+* Add 1 scan: add 1 scan at the end of the pattern.
+* Trim trailing scans: delete empty scans at the end of the pattern.
+* Toggle hidden lanes: not implemented in Alpha 1.
+
+## Note Type
+
+Not implemented in Alpha 1.
+
+## Timing
+
+* Divisions per beat: adjust snapping of newly added notes, as well as the scanline; does not affect existing notes.
+* BPM Change: add, modify or delete a BPM change event at the scanline.
+
+## Keysounds
+
+* Selected: the keysound(s) of selected notes.
+* Upcoming: the keysound(s) of upcoming notes.
+
+In both cases, if you click "modify" and put multiple keysounds into the "selected" column, they will apply to selected/upcoming notes successively. For example, if you set upcoming keysounds to "s1.wav", "s2.wav" and "s3.wav", the next note you place will have keysound "s1.wav", the next note "s2.wav", the next note "s3.wav", the next note warps back to "s1.wav", and so on.
+
+## Markers
+
+Shows markers of each scan, each beat, the time of each beat, and all BPM events. The initial BPM is not shown here.
+
+Click or touch anywhere in this area to move the scanline. Pasting, BPM changes and playback are dependent on scanline location.
+
+## Workspace
+
+Place, move or delete notes in the pattern here.
+
+* Left click on empty position: add note
+* Left click on existing note: select note; hold Ctrl or Shift to select multiple
+* Right click: delete note
+* Scrollwheel: scroll the pattern
+* Ctrl-Scrollwheel: zoom in/out
+
+## Play Button
+
+Play the backing track as well as keysounds of all placed notes, starting at the scanline. You can also press the space key. During playback, most editing functions are disabled. You can still place new notes, but their keysounds will not be played.
