@@ -1,4 +1,4 @@
-When a scanline passes the center of a note, hit it in one of the following ways, depending on the control scheme of the pattern you are playing.
+When a scanline passes the center of a note, hit it in one of the following ways, depending on the pattern's control scheme: Touch, Keys or KM.
 
 ![Basic Note Demo](https://i.imgur.com/XWiZqSt.gif)
 
