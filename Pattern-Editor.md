@@ -6,7 +6,7 @@ A collection of different patterns on the same song. Equivalent to "song" or "be
 
 ### Pattern
 
-The unit of gameplay. Each pattern is specific to one control scheme.
+The unit of gameplay. Each pattern has a name, a difficulty number, and is specific to one control scheme.
 
 ### Scan
 
