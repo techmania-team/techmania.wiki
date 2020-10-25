@@ -39,8 +39,8 @@ Future versions of TECHMANIA will introduce more types of notes, some requiring 
 
 Regardless of the selected pattern's control scheme, you can activate Fever in any of the following ways:
 
-* Clicking the fever button
 * Touching the fever button
 * Pressing Space/Backspace/Numpad 0/Numpad Enter
+* Clicking the fever button
 
 While active, Fever will improve the judgement of notes played.
