@@ -41,7 +41,6 @@ Regardless of the selected pattern's control scheme, you can activate Fever in a
 
 * Clicking the fever button
 * Touching the fever button
-* Pressing Space
-* Pressing Backspace
+* Pressing Space/Backspace/Numpad 0/Numpad Enter
 
 While active, Fever will improve the judgement of notes played.
