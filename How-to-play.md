@@ -20,7 +20,7 @@ These lanes correspond to 4 rows of keys:
 
 ![Keyboard illustration with each row marked](https://imgur.com/LUhF9ju.png)
 
-When the time comes to play a note in some lane, press any number, letter or punctuation key in the corresponding row:
+To play a note in some lane, press any number, letter or punctuation key in the corresponding row:
 
 * For lane 0, press any of: `` `1234567890-=``, or `/*-` on the numpad.
 * For lane 1, press any of: `qwertyuiop[]\`, or `789` on the numpad.
