@@ -37,9 +37,11 @@ Future versions of TECHMANIA will introduce more types of notes, some requiring 
 
 # About Fever
 
-Regardless of the selected pattern's control scheme, you can activate fever in any of the following ways:
+Regardless of the selected pattern's control scheme, you can activate Fever in any of the following ways:
 
 * Clicking the fever button
 * Touching the fever button
 * Pressing Space
 * Pressing Backspace
+
+While active, Fever will improve the judgement of notes played.
