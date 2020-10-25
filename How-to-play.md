@@ -8,7 +8,7 @@ There are 3 control schemes in TECHMANIA. When selecting a pattern, the icon to 
 
 # ![Touch icon](https://imgur.com/OEKXJvN.png) Touch
 
-In this control scheme, touch the notes to play them. This requires a touchscreen monitor; clicks do not count.
+In this control scheme, touch the notes to play them. This requires a touchscreen monitor; clicks do not count. You can test your touchscreen from the options menu.
 
 # ![Keys icon](https://imgur.com/0jWEtsx.png) Keys
 
