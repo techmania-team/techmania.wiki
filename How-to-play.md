@@ -1,27 +1,45 @@
-When a scanline passes the center of a note, hit it in one of the following ways, depending on the pattern's control scheme (Touch, Keys or KM).
+When a scanline passes the center of a note, hit it!
 
-![Basic Note Demo](https://i.imgur.com/XWiZqSt.gif)
+![Animation showing a note and a scanline](https://i.imgur.com/OKvXPun.gif)
 
-# Touch
+There are 3 control schemes in TECHMANIA. When selecting a pattern, the icon to the left of its name tells you which control scheme the pattern uses.
 
-Touch the note. This requires a touchscreen monitor. Clicks do not count.
+![An arrow pointing to 3 control scheme icons in the pattern selection screen](https://imgur.com/qchs9iT.png)
 
-# Keys
+# ![Touch icon](https://imgur.com/OEKXJvN.png) Touch
 
-Press any key corresponding to the lane the note is in.
+In this control scheme, touch the notes to play them. This requires a touchscreen monitor; clicks do not count.
 
-![Lanes](https://i.imgur.com/YkPouqf.png)
+# ![Keys icon](https://imgur.com/0jWEtsx.png) Keys
 
-![Keys](https://i.imgur.com/qE8bGW7.png)
+Notice how each note lies in 1 of 4 lanes:
 
-For lane 0, press any of: `` `1234567890-=``, or `/*-` on the numpad.
+![Game screenshot with each lane marked](https://imgur.com/648j3hQ.png)
 
-For lane 1, press any of: `qwertyuiop[]\`, or `789` on the numpad.
+These lanes correspond to 4 rows of keys:
 
-For lane 2, press any of: `asdfghjkl;'`, or `456` on the numpad.
+![Keyboard illustration with each row marked](https://imgur.com/LUhF9ju.png)
 
-For lane 3, press any of: `zxcvbnm,./`, or `123` on the numpad.
+When the time comes to play a note in some lane, press any number, letter or punctuation key in the corresponding row:
 
-# KM (Keys + Mouse)
+* For lane 0, press any of: `` `1234567890-=``, or `/*-` on the numpad.
+* For lane 1, press any of: `qwertyuiop[]\`, or `789` on the numpad.
+* For lane 2, press any of: `asdfghjkl;'`, or `456` on the numpad.
+* For lane 3, press any of: `zxcvbnm,./`, or `123` on the numpad.
 
-For Basic Notes, simply click them; certain other types of notes (will be added in a later version) will require the keyboard. Touches do not count.
+Currently only the QWERTY keyboard layout is supported.
+
+# ![KM icon](https://imgur.com/oiSj3Qc.png) KM (Keys + Mouse)
+
+In this control scheme, click notes to play them. Touches do not count.
+
+Future versions of TECHMANIA will introduce more types of notes, some requiring the keyboard.
+
+# About Fever
+
+Regardless of the selected pattern's control scheme, you can activate fever in any of the following ways:
+
+* Clicking the fever button
+* Touching the fever button
+* Pressing Space
+* Pressing Backspace
