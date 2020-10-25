@@ -41,5 +41,6 @@ All features and options in the editor are, hopefully, either self-explanatory o
 * As soon as you open a pattern for editing, the editor will load all keysounds in the background. This may take a few seconds, and until they are all loaded, playback will be temporarily disabled.
 * You can select the number of hidden lanes shown in the editor. This is only visual; decreasing the lanes shown does not actually delete any lane or note.
 * If a button is greyed out, it means that feature will be added in future versions.
+* Buttons and toggles regarding note types currently do nothing.
 * The editor will always leave exactly 1 empty scan at the end of the pattern. If you place a note in that scan, a new scan will be added. Likewise, if you remove notes so that there are multiple empty scans at the end, all but one will be deleted.
 * Currently, undo and redo will cause all notes to be deleted and respawned. This may take a few seconds. I will optimize this in future versions.
