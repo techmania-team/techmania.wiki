@@ -2,17 +2,17 @@ Due to the variety of note types, it is possible to place notes in a way that is
 
 Please refer to the [Terminology](https://github.com/macmillan333/techmania/wiki/Terminology) page when necessary.
 
-For the purpose of defining invalid placements, anchors in drag notes are considered notes.
-
 # Universal: all notes
 * Notes can not be placed at the exact same (pulse, lane) with each other.
-* Notes can not be placed before pulse 0.
-* Notes can not be placed above lane 0 or below lane 11.
+* Notes (including drag anchors) can not be placed before pulse 0.
+* Notes (including drag anchors) can not be placed above lane 0 or below lane 11. Control points are not limited by this.
 
 # Universal: long notes (drag, hold, repeat hold)
-* Long notes cannot cover other notes.
+* Long notes can not cover other notes.
 
 # Chain notes
+* Each chain head must be connected to at least 1 chain node.
+* Each chain node must be connected to a chain head.
 * No 2 chain heads or chain nodes can be placed at the same pulse. This includes hidden notes.
 * Chain paths can not cross scans.
 
