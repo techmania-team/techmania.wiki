@@ -1,11 +1,17 @@
 # File and folder structure
-
 The track folder is located in the same folder as TECHMANIA.exe, named `Tracks`. Each subfolder in `Tracks` corresponds to one track. Each track folder contains all resource files, as well as a `track.tech` file that contains the patterns and metadata. The content of `track.tech` is an object of type [TrackBase](https://github.com/macmillan333/techmania/blob/master/TECHMANIA/Assets/Scripts/Track.cs), serialized as JSON.
 
 By default, a track folder is named `<Artist> - <Title> - <creation time>`, but the name does not matter. The game reads in artist and title from `track.tech`, not the folder's name.
 
-# Other notes
+# Controls on drag notes
+* Click a drag head to select the note. Curves can not detect clicks at this moment; do not click on them.
+* Select a drag note to show the anchors, control points and the anchor receiver (the brown line in the middle of the curve).
+* Left click the anchor receiver to add an anchor. Make sure the click lands on the brown line, not the curve.
+* Left click and drag an anchor or control point to move it. Beware of invalid note placements.
+* Hold Ctrl, left click and drag an anchor to reset its control points.
+* Right click an anchor or control point to remove it.
 
+# Other notes
 All features and options in the editor are, hopefully, either self-explanatory or explained by an accompanying tooltip. Here are some more notes on various aspects.
 
 * If a button is greyed out, it means that feature will be added in a future version.
