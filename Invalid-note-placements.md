@@ -15,6 +15,7 @@ Please refer to the [Terminology](https://github.com/macmillan333/techmania/wiki
 * Each chain node must be connected to a chain head.
 * No 2 chain heads or chain nodes can be placed at the same pulse. This includes hidden notes.
 * Chain paths can not cross scans.
+* Chain paths can not cover other notes.
 
 # Drag notes
 * Drag curves can not cross scans.
@@ -31,6 +32,12 @@ Please refer to the [Terminology](https://github.com/macmillan333/techmania/wiki
 * Each repeat note (including repeat hold note) must be connected to a repeat head.
 * Repeat notes can not be more than 2 scans away from the repeat head it's connected to. Note that crossing scans is allowed, but discouraged.
 * The end points of repeat hold notes can not be more than 2 scans away from the repeat head it's connected to.
+* Repeat paths can not cover other notes.
 
 # Interaction between different types
 * Chain paths, repeat paths, hold trails, repeat hold trails and drag curves can not cross each other.
+
+# Control-scheme-specific
+* In Keys, drag notes can not cross lanes.
+* In KM, no 2 basic notes, chain heads, chain nodes or drag heads can be placed at the same pulse.
+* In KM, no basic notes, chain heads, chain nodes or drag heads can be placed at a pulse where a drag curve is present.
