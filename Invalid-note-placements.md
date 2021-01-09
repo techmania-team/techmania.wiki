@@ -21,6 +21,7 @@ Please refer to the [Terminology](https://github.com/macmillan333/techmania/wiki
 * Inside a drag note, each anchor must be placed to the right of the previous one.
 * On an anchor, the left control point must be to the left of the anchor, and the right control point must be to the right.
 * The anchors and control points can not be set in a way that makes the curve flow to the left at any point.
+* A drag note must contain at least 2 anchors.
 
 # Hold notes
 * Hold notes can not be longer than 2 scans.
