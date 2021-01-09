@@ -26,6 +26,8 @@ For the purpose of defining invalid placements, anchors in drag notes are consid
 * Hold notes can not be longer than 2 scans.
 
 # Repeat notes
+* Each repeat head must be connected to at least 1 repeat note.
+* Each repeat note (including repeat hold note) must be connected to a repeat head.
 * Repeat notes can not be more than 2 scans away from the repeat head it's connected to. Note that crossing scans is allowed, but discouraged.
 * The end points of repeat hold notes can not be more than 2 scans away from the repeat head it's connected to.
 
