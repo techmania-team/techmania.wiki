@@ -33,5 +33,13 @@ BREAK: -0.5 * current amount
 ```
 These values make it too easy to accumulate fever in shorter tracks, and too difficult in longer tracks. The accumulation rate may be adjusted to be related to track length in the future.
 
+# Fever bonus
+```
+MAX: +1
+COOL: +5
+```
+
 # Hitbox
-For all types of notes, the hitbox is a square, whose side length is equal to the height of a lane. This makes it difficult to play chain notes in Touch/KM, so these notes may receive extended hitboxes in the future.
+For all types of notes, the hitbox is a square, whose side length is equal to the height of a lane. This makes it difficult to play chain notes in Touch/KM patterns of faster tracks, so these notes may receive extended hitboxes in the future.
+
+Currently long notes (hold, drag, repeat hold) require continuous input until the last pulse. It may be better to allow a few grace pulses at the end, so the player can cease input a bit earlier than intended and still complete the note.
