@@ -1,43 +1,83 @@
-When a scanline passes the center of a note, hit it!
+When a scanline passes the center of a note, play it!
 
 ![Animation showing a note and a scanline](https://i.imgur.com/OKvXPun.gif)
 
-There are 3 control schemes in TECHMANIA. When selecting a pattern, the icon to the left of its name tells you which control scheme the pattern uses.
+TECHMANIA supports 3 different control schemes. When selecting a pattern, the icon to the left of its name tells you which control scheme to use.
 
 ![An arrow pointing to 3 control scheme icons in the pattern selection screen](https://imgur.com/qchs9iT.png)
 
+Launch the in-game tutorials to view video demonstrations.
+
 # ![Touch icon](https://imgur.com/OEKXJvN.png) Touch
 
-In this control scheme, touch the notes to play them. This requires a touchscreen monitor; clicks do not count. You can test your touchscreen from the options menu.
+The Touch control scheme requires a touchscreen. You can test your touchscreen from the options menu. It is also recommended that you go to system settings and turn off visual feedback for touches, as they may cause the game to lag. On Windows 10, this option can be found in Settings - Ease of Access - Mouse pointer - Change touch feedback.
+
+### ![](https://imgur.com/XeUKzrk.png) Basic note
+Touch the note when the scanline passes its center.
+
+### ![](https://imgur.com/D9ihf4e.png) Chain note
+Touch and drag along the chain, following the speed of the scanline.
+
+### ![](https://imgur.com/i3W1PZq.png) Drag note
+Touch and drag along the curve, following the speed of the scanline. You do not need to release your finger on time.
+
+### ![](https://imgur.com/fUgg8DL.png) Hold note
+Touch and hold your finger on the note head, until the scanline reaches the end of the note. You do not need to release your finger on time.
+
+### ![](https://imgur.com/EUnxJxG.png) Repeat note
+Touch the note head when the scanline passes its center, as well as any little note after it.
+
+For long notes, hold your finger on the note head, the same way as with hold notes.
 
 # ![Keys icon](https://imgur.com/0jWEtsx.png) Keys
 
-Notice how each note lies in 1 of 4 lanes:
+The Keys control scheme uses these 4 rows of keys on your keyboard. Each row corresponds to one of four lanes on the screen. To play a note in a certain lane, press any key in the corresponding row.
 
-![Game screenshot with each lane marked](https://imgur.com/648j3hQ.png)
-
-These lanes correspond to 4 rows of keys:
-
-![Keyboard illustration with each row marked](https://imgur.com/LUhF9ju.png)
-
-To play a note in some lane, press any number, letter or punctuation key in the corresponding row:
-
-* For lane 0, press any of: `` `1234567890-=``, or `/*-` on the numpad.
-* For lane 1, press any of: `qwertyuiop[]\`, or `789` on the numpad.
-* For lane 2, press any of: `asdfghjkl;'`, or `456` on the numpad.
-* For lane 3, press any of: `zxcvbnm,./`, or `123` on the numpad.
+![Tutorial screenshot showing the correspondence between rows and lanes](https://imgur.com/914c0g9.png)
 
 Currently only the QWERTY keyboard layout is supported.
 
-# ![KM icon](https://imgur.com/oiSj3Qc.png) KM (Keys + Mouse)
+### ![](https://imgur.com/XeUKzrk.png) Basic note
+Press a key when the scanline passes the note’s center.
 
-In this control scheme, click notes to play them. Touches do not count.
+### ![](https://imgur.com/D9ihf4e.png) Chain note
+Play each node as a separate basic note.
 
-Future versions of TECHMANIA will introduce more types of notes, some requiring the keyboard.
+### ![](https://imgur.com/i3W1PZq.png) Drag note
+Press and hold a key until the note head reaches the end of the curve. You do not need to release the key on time.
+
+### ![](https://imgur.com/fUgg8DL.png) Hold note
+Press and hold a key until the scanline reaches the end of the note. You do not need to release the key on time.
+
+### ![](https://imgur.com/EUnxJxG.png) Repeat note
+Press a key when the scanline passes the note head’s center, as well as any little note after it.
+
+For long notes, hold the key, the same way as with drag and hold notes.
+
+# ![KM icon](https://imgur.com/oiSj3Qc.png) KM
+
+KM stands for Keyboard and Mouse. In the KM control scheme, you use the mouse to play some types of notes (basic, chain, drag), and the keyboard to play the other types (hold, repeat). Different from the Keys control scheme, here you can press any key in any row to play the keyboard notes, wherever they are.
+
+### ![](https://imgur.com/XeUKzrk.png) Basic note
+Click the note when the scanline passes its center.
+
+### ![](https://imgur.com/D9ihf4e.png) Chain note
+Click and drag along the chain, following the speed of the scanline.
+
+### ![](https://imgur.com/i3W1PZq.png) Drag note
+Click and drag along the curve, following the speed of the scanline. You do not need to release the mouse button on time.
+
+### ![](https://imgur.com/fUgg8DL.png) Hold note
+Press and hold any key until the scanline reaches the end of the note. You do not need to release the key on time.
+
+### ![](https://imgur.com/EUnxJxG.png) Repeat note
+Press any key when the scanline passes the note head’s center, as well as any little note after it.
+
+For long notes, hold the key, the same way as with hold notes.
 
 # About Fever
 
-Regardless of the selected pattern's control scheme, you can activate Fever in any of the following ways:
+Regardless of control scheme, you can activate Fever in any of the following ways:
 
 * Touching the Fever button
 * Pressing Space/Backspace/Numpad 0/Numpad Enter
