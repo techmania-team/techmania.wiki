@@ -14,7 +14,7 @@ In a pattern, each scan spans the same number of beats. This number (Beats per s
 
 # Note position
 ### Lane
-The vertical position of a note. Lanes are numbered 0 to 11, from top to bottom. Lanes 0~3 are playable lanes; lanes 4~11 are hidden lanes. Notes in hidden lanes are hidden notes; these notes are hidden from gameplay, play their keysounds automatically, and do not affect scoring.
+The vertical position of a note. Lanes are numbered 0 to 11, from top to bottom. Lanes 0-3 are playable lanes; lanes 4-11 are hidden lanes. Notes in hidden lanes are hidden notes; these notes are hidden from gameplay, play their keysounds automatically, and do not affect scoring.
 
 Note that the editor allows you to choose from 0, 4 or 8 hidden lanes. This is purely visual; decreasing this number does not remove any lanes or notes.
 
