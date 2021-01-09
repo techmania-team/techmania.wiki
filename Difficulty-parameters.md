@@ -33,7 +33,7 @@ BREAK: -0.5 * current amount
 ```
 These values make it too easy to accumulate Fever in shorter tracks, and too difficult in longer tracks. The accumulation rate may be adjusted to be related to track length in the future.
 
-Fever lasts 10 seconds.
+Once activated, Fever lasts 10 seconds.
 
 # Fever bonus
 ```
