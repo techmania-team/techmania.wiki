@@ -1,4 +1,6 @@
-Below are the current values of difficulty parameters, as of version 0.1. They will be continuously adjusted in future versions. There may also be a way to customize them in a future version.
+Applies to version: 0.1.1
+
+Below are the current values of difficulty parameters. They will be continuously adjusted in future versions. There may also be a way to customize them in a future version.
 
 # Judgements
 ```
