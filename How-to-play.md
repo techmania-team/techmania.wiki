@@ -1,3 +1,5 @@
+Applies to version: 0.1.1
+
 When a scanline passes the center of a note, play it!
 
 ![Animation showing a note and a scanline](https://i.imgur.com/OKvXPun.gif)
