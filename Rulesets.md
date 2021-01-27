@@ -7,7 +7,7 @@ A ruleset is a collection of parameters that determine the difficulty of TECHMAN
 1. Make sure you have launched TECHMANIA and visited the options menu at least once.
 2. In File Explorer, look for a folder called `TECHMANIA` in your documents folder. It's usually located at `C:\Users\<username>\OneDrive\Documents\TECHMANIA` or `C:\Users\<username>\Documents\TECHMANIA`. You should see a file called `options.json` here.
 3. Next to `options.json`, create a new file called `ruleset.json`.
-4. Open `ruleset.json`, paste in the following content (including the braces), and save:
+4. Open `ruleset.json` with any text editor, paste in the following content (including the braces), and save:
 
 ```
 {
