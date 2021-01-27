@@ -1,4 +1,4 @@
-Applies to version: 0.1.1
+Applies to version: 0.2
 
 These should only be of significance to pattern authors.
 
