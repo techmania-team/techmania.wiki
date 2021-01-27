@@ -1,4 +1,4 @@
-Applies to version: 0.1.1
+Applies to version: 0.2
 
 Refer to the [terminology](https://github.com/techmania-team/techmania/wiki/Terminology) page if necessary.
 
