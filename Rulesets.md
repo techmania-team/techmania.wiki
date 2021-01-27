@@ -30,35 +30,69 @@ A ruleset is a collection of parameters that determine the difficulty of TECHMAN
 ```
 
 5. If done correctly, the next time you launch TECHMANIA, you should see "Custom ruleset active" on the bottom-right corner.
-6. Read about the parameters below and adjust them in `ruleset.json` to your liking. Make sure you write a comma after every line except `hpRecovery`.
+6. Read about the parameters below and adjust them in `ruleset.json` to your liking. Make sure you write a comma after every line except `hpRecovery`. Note that the values you pasted just now are the same values as the default ruleset.
 7. Save `ruleset.json` and it will apply the next time you start a pattern, either from the main menu or from retrying. You do not need to restart TECHMANIA.
 8. If you need to revert to the default ruleset, you can rename `ruleset.json` to something else, such as `ruleset.json.renamed`. When you need the custom ruleset again, rename the file back to `ruleset.json`.
 
 # Parameters
 
-# Judgements
+Below are descriptions of each parameter in the ruleset.
+
+### Version
+
+Please do not modify the line `"version": "1",`.
+
+### Timing windows
+
+When you play a note, the game will compare the current time and the note's correct time, and reach a judgement as below. All time windows are in seconds.
+
+![A diagram illustrating how the game makes judgements.](https://imgur.com/8Skl6pB.png)
+
+If it's `breakThreshold` seconds past a note's correct time and the game still received no input on that note, it becomes a BREAK.
+
+`longNoteGracePeriod` is a special window applied to long notes (hold, drag and repeat hold). For the last `longNoteGracePeriod` seconds during a long note, missing input will not cause a MISS.
+
+### Hitbox sizes
+
+Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is 1/4 of a scan's height); all notes' hitboxes have a height of 1. For example, when `hitboxWidth` is 1.5, it means hitbox widths are 1.5 times their height. During gameplay, you can press F5 to show/hide the hitboxes.
+
+Notes that involve dragging (chain, drag) are harder to hit correctly than other notes, so they receive special rules. `chainHeadHitboxWidth` and `chainNodeHitboxWidth` define the hitbox width of chain heads and chain nodes, respectively. Drag notes have normal hitboxes at rest, but once the player starts dragging, the hitbox size changes to `ongoingDragHitboxWidth` and `ongoingDragHitboxHeight`.
+
+### HP
+
+**Watch out!** HP-related parameters must be integers.
+
+The player starts with `maxHp` points of HP, each MISS or BREAK decreases HP by `hpLoss` points, and other judgements increase HP by `hpRecovery` points.
+
+# Other parameters
+
+The following parameters currently cannot be customized.
+
+### Score
 ```
-Judgement | Timing window | Score
+Judgement | Score
 -----------------------------------------------------
-R-MAX     | 0-30 ms       | 300,000 / number of notes
-MAX       | 30-50 ms      | R-MAX - 1
-COOL      | 50-100 ms     | R-MAX * 0.7
-GOOD      | 100-150 ms    | R-MAX * 0.4
-MISS      | 150-300 ms    | 0
-BREAK     | > 300 ms      | 0
+R-MAX     | 300,000 / number of notes
+MAX       | R-MAX - 1
+COOL      | R-MAX * 0.7
+GOOD      | R-MAX * 0.4
+MISS      | 0
+BREAK     | 0
 ```
 
-# HP
-```
-Max HP: 1000
-Per MISS/BREAK: -50
-Other judgements: +4
-```
-
-# Combo
-```
+### Combo
 Ongoing long notes (hold, drag, repeat hold) add 1 combo each 60 pulses (1/4 beat).
+
+### Fever accumulation
+
+
+### Fever bonus
 ```
+MAX: +1
+COOL: +5
+```
+Fever does not affect HP regeneration.
+
 
 # Fever
 ```
@@ -70,15 +104,3 @@ BREAK: -0.5 * current amount
 These values make it too easy to accumulate Fever in shorter tracks, and too difficult in longer tracks. The accumulation rate may be adjusted to be related to track length in the future.
 
 Once activated, Fever lasts 10 seconds.
-
-# Fever bonus
-```
-MAX: +1
-COOL: +5
-```
-Fever does not affect HP regeneration.
-
-# Hitbox
-For all types of notes, the hitbox is a square, whose side length is equal to the height of a lane. This makes it difficult to play chain notes in Touch/KM patterns of faster tracks, so these notes may receive extended hitboxes in the future.
-
-Currently long notes (hold, drag, repeat hold) require continuous input until the last pulse. It may be better to allow a few grace pulses at the end, so the player can cease input a bit earlier than intended and still complete the note.
