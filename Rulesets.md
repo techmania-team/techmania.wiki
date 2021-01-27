@@ -31,7 +31,7 @@ A ruleset is a collection of parameters that determine the difficulty of TECHMAN
 
 5. If done correctly, the next time you launch TECHMANIA, you should see "Custom ruleset active" on the bottom-right corner.
 6. Read about the parameters below and adjust them in `ruleset.json` to your liking. Make sure you write a comma after every line except `hpRecovery`. Note that the values you pasted just now are the same values as the default ruleset.
-7. Save `ruleset.json` and it will apply the next time you start a pattern, either from the main menu or from retrying. You do not need to restart TECHMANIA.
+7. Save `ruleset.json` and it will apply the next time you start a pattern, either from the main menu or from restarting/ retrying. You do not need to restart TECHMANIA.
 8. If you need to revert to the default ruleset, you can rename `ruleset.json` to something else, such as `ruleset.json.renamed`. When you need the custom ruleset again, rename the file back to `ruleset.json`.
 
 # Parameters
