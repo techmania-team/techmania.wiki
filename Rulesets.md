@@ -71,7 +71,7 @@ The following parameters currently cannot be customized.
 ### Score
 ```
 Judgement | Score
------------------------------------------------------
+---------------------------------------
 R-MAX     | 300,000 / number of notes
 MAX       | R-MAX - 1
 COOL      | R-MAX * 0.7
@@ -84,7 +84,11 @@ BREAK     | 0
 Ongoing long notes (hold, drag, repeat hold) add 1 combo each 60 pulses (1/4 beat).
 
 ### Fever accumulation
+Each Rainbow MAX or MAX increases Fever by `(track length in seconds) / (number of notes) / 12.5`. A full Fever bar corresponds to 1. This equation means that a perfect play will fill up the Fever bar roughly once every 12.5 seconds, regardless of track length and the number of notes.
 
+A MISS will decrease the current Fever by 25%; a BREAK by 50%.
+
+Once activated, Fever lasts 10 seconds.
 
 ### Fever bonus
 ```
@@ -92,15 +96,3 @@ MAX: +1
 COOL: +5
 ```
 Fever does not affect HP regeneration.
-
-
-# Fever
-```
-Max Fever: 1
-Per R-MAX/MAX: +8 / number of notes
-MISS: -0.25 * current amount
-BREAK: -0.5 * current amount
-```
-These values make it too easy to accumulate Fever in shorter tracks, and too difficult in longer tracks. The accumulation rate may be adjusted to be related to track length in the future.
-
-Once activated, Fever lasts 10 seconds.
