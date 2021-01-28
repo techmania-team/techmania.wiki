@@ -48,4 +48,4 @@ At 1940 ms, the player touches the note. At 1990 ms, the game receives the touch
 
 ---
 
-[1] Under the hood this is implemented by running a second timer which is ahead/behind the base timer by the offset amount. Playable notes run on the second timer, while backing track, BGA and hidden notes run on the base timer. However I feel this is more easily explained with "note offset modifies correct time", and they are conceptually the same thing.
+[1] Under the hood this is implemented by running a second timer which is ahead/behind the base timer by the offset amount. Playable notes run on the second timer, while backing track, BGA and hidden notes run on the base timer. However I feel "note offset modifies correct time" is an easier explanation, and in the end they achieve the same affect.
