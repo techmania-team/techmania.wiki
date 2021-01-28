@@ -20,7 +20,7 @@ The note's keysound also plays at 2040 ms, when it ideally should play at 2000 m
 
 # Note offset
 
-Note offset modifies notes' correct time.
+Note offset modifies notes' correct time. [1]
 
 In the example above, say the player sets the note offset to -50 ms. Then, the note's correct time becomes 1950 ms.
 
@@ -45,3 +45,7 @@ One recommended way to set note offset and input latency is to have them be the 
 In the example above, say the player sets the note offset to -50ms, and input latency to 50 ms. Then, the note's correct time becomes 1950 ms.
 
 At 1940 ms, the player touches the note. At 1990 ms, the game receives the touch, calculates the time difference as (40 - 50) = -10 ms, and the keysound plays at 1990 ms.
+
+---
+
+[1] Under the hood this is implemented by running a second timer which is ahead/behind the base timer by the offset amount. Playable notes run on the second timer, while backing track, BGA and hidden notes run on the base timer. However I feel this is more easily explained with "note offset modifies correct time", and they are conceptually the same.
