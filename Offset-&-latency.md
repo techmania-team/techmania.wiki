@@ -46,8 +46,6 @@ In the example above, say the player sets the note offset to -50ms, and input la
 
 At 1940 ms, the player touches the note. At 1990 ms, the game receives the touch, calculates the time difference as (40 - 50) = -10 ms, and the keysound plays at 1990 ms.
 
-
-
 ---
 
 [1] Under the hood this is implemented by running a second timer which is ahead/behind the base timer by the offset amount. Playable notes run on the second timer, while backing track, BGA and hidden notes run on the base timer. However I feel this is more easily explained with "note offset modifies correct time", and they are conceptually the same.
