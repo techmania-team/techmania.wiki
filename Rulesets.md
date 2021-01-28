@@ -56,7 +56,7 @@ If it's `breakThreshold` seconds past a note's correct time and the game still r
 
 ### Hitbox sizes
 
-Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is 1/4 of a scan's height); all notes' hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
+Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is 1/4 of a scan's height); all hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
 
 ![An example showing notes at different hitbox widths.](https://imgur.com/04e8IG6.png)
 
