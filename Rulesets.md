@@ -58,7 +58,7 @@ If it's `breakThreshold` seconds past a note's correct time and the game still r
 
 Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is 1/4 of a scan's height); all notes' hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
 
-![An example showing notes at different hitbox widths.](https://imgur.com/LhLlnD8.png)
+![An example showing notes at different hitbox widths.](https://imgur.com/04e8IG6.png)
 
 Notes that involve dragging (chain, drag) are harder to hit correctly than other notes, so they receive special rules. `chainHeadHitboxWidth` and `chainNodeHitboxWidth` define the hitbox width of chain heads and chain nodes, respectively. Drag notes have normal hitboxes at rest, but once the player starts dragging, the hitbox size changes to `ongoingDragHitboxWidth` and `ongoingDragHitboxHeight`.
 
