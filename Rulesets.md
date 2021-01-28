@@ -88,7 +88,7 @@ BREAK     | 0
 Ongoing long notes (hold, drag, repeat hold) add 1 combo each 60 pulses (1/4 beat).
 
 ### Fever accumulation
-Each Rainbow MAX or MAX increases Fever by `(track length in seconds) / (number of notes) / 12.5`. A full Fever bar corresponds to 1. This equation means that a perfect play will fill up the Fever bar roughly once every 12.5 seconds, regardless of track length and the number of notes.
+Each Rainbow MAX or MAX increases Fever by `(track length in seconds) / (number of notes) / 12.5`. A full Fever bar corresponds to 1. This formula means that a perfect play will fill up the Fever bar roughly once every 12.5 seconds, regardless of track length and the number of notes.
 
 A MISS will decrease the current Fever by 25%; a BREAK by 50%.
 
