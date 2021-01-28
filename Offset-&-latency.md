@@ -2,7 +2,7 @@ Applies to version: 0.2
 
 TECHMANIA provides 2 ways to adjust the timing of notes and judgements: note offset and input latency. Calibrate and adjust them from the options menu.
 
-# Background information
+# How timing works
 
 Each note has a "**correct time**", which means the correct time to play this note is exactly this many seconds after the backing track starts. This is also the moment when the scanline will pass the note's exact center.
 
