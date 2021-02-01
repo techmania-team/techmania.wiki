@@ -16,7 +16,7 @@ At 1990 ms, the player touches the note on a touchscreen with 50 ms lag.
 
 At 2040 ms, the game receives the touch. The current time is 2040 ms, the correct time is 2000 ms, so the game thinks the player played the note 40 ms too late.
 
-The note's keysound also plays at 2040 ms, when it ideally should play at 2000 ms.
+The note's keysound also plays at 2040 ms, when it ideally should play at 1990 ms.
 
 # Note offset
 
