@@ -136,7 +136,7 @@ Ongoing long notes (hold, drag, repeat hold) add 1 combo each 60 pulses (1/4 bea
 At the result screen, the player will receive a rank based on their score as follows:
 ```
 Score         | Rank
--------------------
+--------------------
 Failed        | F
 0-220000      | C
 220001-260000 | B
