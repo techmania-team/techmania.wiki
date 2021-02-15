@@ -121,7 +121,7 @@ Once activated, Fever lasts 10 seconds.
 
 ## **(NEW in 0.3)** Fever bonus
 
-When Fever is active, MAX, COOL and GOOD judgements will each receive `feverBonusOnMax`, `feverBonusOnCool`, `feverBonusOnGood` points in Fever bonus.
+When Fever is active, MAX, COOL and GOOD judgements will receive `feverBonusOnMax`, `feverBonusOnCool`, `feverBonusOnGood` points in Fever bonus, respectively.
 
 # Other parameters
 
