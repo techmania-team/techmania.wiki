@@ -1,4 +1,4 @@
-Applies to version: 0.2
+Applies to version: 0.3
 
 Due to the variety of note types, it is possible to place notes in a way that is considered invalid. These placements may cause the game to freeze when loading, make some notes unplayable, or make the pattern hard to read. The editor prevents you from making some, but not all, of the invalid placements. For now it is up to the pattern author to fully avoid these placements. The editor will be able to detect more invalid placements in the future.
 
@@ -6,8 +6,8 @@ Please refer to the [Terminology](https://github.com/techmania-team/techmania/wi
 
 # Universal: all notes
 * Notes can not be placed at the exact same (pulse, lane) with each other.
-* Notes (including drag anchors) can not be placed before pulse 0.
-* Notes (including drag anchors) can not be placed above lane 0 or below lane 63. Control points are not limited by this.
+* Notes can not be placed before pulse 0.
+* Notes can not be placed above lane 0 or below lane 63.
 
 # Universal: long notes (drag, hold, repeat hold)
 * Long notes can not cover other notes.
