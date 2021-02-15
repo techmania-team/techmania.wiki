@@ -1,4 +1,4 @@
-Applies to version: 0.2
+Applies to version: 0.3
 
 When a scanline passes the center of a note, play it!
 
@@ -85,4 +85,4 @@ Regardless of control scheme, you can activate Fever in any of the following way
 * Pressing Space/Backspace/Numpad 0/Numpad Enter
 * Clicking the Fever button
 
-While active, Fever will improve the judgement of notes played.
+While active, Fever will improve the judgement of notes played, and recover HP faster.
