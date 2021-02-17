@@ -148,6 +148,7 @@ The `packedNote` part is a string in one of the two following formats:
 Similar to the previous section, a note will use the 2nd format if its volume, pan or end-of-scan value is different from default. Drag notes should never be marked as end-of-scan, though.
 
 Each drag node consists of 1 anchor and 2 control points, and is represented as a string in the following format:
+
 `<anchor pulse>|<anchor lane>|<control point left pulse>|<control point left lane>|<control point right pulse>|<control point right lane>`
 
 All values are floating point numbers. The anchor's pulse and lane is relative to the note head; the control points' pulse and lane are relative to the anchor.
