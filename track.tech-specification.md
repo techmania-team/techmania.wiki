@@ -149,6 +149,6 @@ Similar to the previous section, a note will use the 2nd format if its volume, p
 
 Each drag node consists of 1 anchor and 2 control points, and is represented as a string in the following format:
 
-`<anchor pulse>|<anchor lane>|<control point left pulse>|<control point left lane>|<control point right pulse>|<control point right lane>`
+`<anchor pulse>|<anchor lane>|<left control point pulse>|<left control point lane>|<right control point pulse>|<right control point lane>`
 
 All values are floating point numbers. The anchor's pulse and lane is relative to the note head; the control points' pulse and lane are relative to the anchor.
