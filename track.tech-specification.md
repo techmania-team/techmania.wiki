@@ -121,10 +121,10 @@ The `packedHoldNotes` section covers notes of type Hold, Repeat Head Hold and Re
 
 Similar to the previous section, a note will use the 2nd format if its volume, pan or end-of-scan value is different from default.
 
-Notice that `pulse` and `lane` are reversed in this section. This is a bug from 0.1, and unfortunately there is no way to fix it without breaking every single pattern created.
+Notice that `pulse` and `lane` are reversed in this section. This is a bug from 0.1, and unfortunately there is no way to fix it without breaking every single pattern ever created.
 
 Other notes:
-* `duration` is in pulses.
+* `duration` is in integer pulses.
 
 # Drag note
 
