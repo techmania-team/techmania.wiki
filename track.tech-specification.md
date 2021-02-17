@@ -80,7 +80,7 @@ If you are working on applications to parse, manipulate or convert .tech files, 
 * `controlScheme` is 0 for Touch, 1 for Keys, and 2 for KM.
 * `lanes` is currently unused.
 * `backingTrack`, `backImage`, and `bga` are optional. Write "" if there is none.
-* Check the tooltips in the editor for explanations on BGA offset, first beat offset and Beat Per Scan.
+* Check the tooltips in the editor for explanations on BGA offset, first beat offset and Beats Per Scan.
 
 # BPM event
 
