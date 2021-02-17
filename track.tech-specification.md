@@ -151,4 +151,4 @@ Each drag node consists of 1 anchor and 2 control points, and is represented as 
 
 `<anchor pulse>|<anchor lane>|<left control point pulse>|<left control point lane>|<right control point pulse>|<right control point lane>`
 
-All values are floating point numbers. The anchor's pulse and lane is relative to the note head; the control points' pulse and lane are relative to the anchor.
+All values are floating point numbers. The anchor's pulse and lane is relative to the note head; the control points' pulse and lane are relative to the anchor. Additionally, the first node is always located at the note head, so its pulse and lane are both 0, and its left control point is ignored; the right control point on the last node is also ignored.
