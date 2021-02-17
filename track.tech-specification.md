@@ -128,7 +128,7 @@ Other notes:
 
 # Drag note
 
-This section covers all drag notes.
+This section covers all drag notes. Each drag note is represented as the following structure:
 
 ```
 				{
