@@ -1,4 +1,4 @@
-Applies to version: 0.3
+Applies to version: 0.3.1
 
 A ruleset is a collection of parameters that determine the difficulty of TECHMANIA. The game contains a built-in, default ruleset, but you can override it with a custom ruleset.
 
@@ -20,6 +20,7 @@ A ruleset is a collection of parameters that determine the difficulty of TECHMAN
     "breakThreshold": 0.3,
     "longNoteGracePeriod": 0.15,
 
+    "scanMargin": 0.04,
     "hitboxWidth": 1.5,
     "chainHeadHitboxWidth": 1.5,
     "chainNodeHitboxWidth": 3,
@@ -68,11 +69,13 @@ If it's `breakThreshold` seconds past a note's correct time and the game still r
 
 ## Hitbox sizes
 
-Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is 23% of a scan's height); all hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
+Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is by default 23% of a scan's height); all hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
 
 ![An example showing notes at different hitbox widths.](https://imgur.com/04e8IG6.png)
 
 Notes that involve dragging (chain, drag) are harder to hit correctly than other notes, so they receive special rules. `chainHeadHitboxWidth` and `chainNodeHitboxWidth` define the hitbox width of chain heads and chain nodes, respectively. Drag notes have normal hitboxes at rest, but once the player starts dragging, the hitbox size changes to `ongoingDragHitboxWidth` and `ongoingDragHitboxHeight`.
+
+**(NEW in 0.3.1)** The game leaves a margin at the top and bottom of each scan in order to distinguish notes in the top and bottom scans more clearly. The height of this margin is `scanMargin` of a scan's height on each side. By default, the margin is 4% on each side, meaning the 4 lanes take up a total of 92% of a scan's height.
 
 ## HP
 
@@ -88,7 +91,7 @@ Each note adds to the score based on its judgement:
 
 ```
 Judgement | Score
----------------------------------------
+-------------------------------------------
 R-MAX     | (R-MAX total) / number of notes
 MAX       | R-MAX - 1
 COOL      | R-MAX * 0.7
