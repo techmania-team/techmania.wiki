@@ -1,4 +1,4 @@
-Applies to version: 0.3
+Applies to version: 0.3.1
 
 When a scanline passes the center of a note, play it!
 
