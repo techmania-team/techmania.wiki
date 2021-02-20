@@ -1,4 +1,4 @@
-Applies to version: 0.3
+Applies to version: 0.3.1
 
 This page explains the specification of TECHMANIA's .tech format.
 
