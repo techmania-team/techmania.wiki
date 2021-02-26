@@ -5,7 +5,7 @@ The track folder is located in the same folder as TECHMANIA.exe, named `Tracks`.
 
 By default, a track folder is named `<Artist> - <Title> - <creation time>`, but the name does not matter. The game reads in artist and title from `track.tech`, not the folder's name.
 
-# Supported formats
+# Supported media formats
 * Audio: .wav, .ogg
 * Video: .wmv, .mp4
 * Image: .jpg, .png
