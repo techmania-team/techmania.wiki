@@ -47,7 +47,10 @@ Tiles are indexed in row-major order, and start from 0. For example, the JSON ob
 ```
 In this example, the first row contains tiles #0, #1, #2 and #3, the second row contains #4, #5, #6 and #7, and the third row contains #8, #9, #10 and #11. The tiles containing sprites are #1 to #10.
 
-`bilinearFilter` tells the game whether to apply bilinear filter when scaling the sprites to different sizes. This filter makes the scaled image smoother, but may produce artifacts at the edges, especially if sprites are not transparent at the edges. In that case, you may want to turn it off.
+`bilinearFilter` tells the game whether to apply bilinear filter when scaling the sprites to different sizes. This filter makes the scaled image smoother, but may produce artifacts at the edges when sprites are not transparent at all 4 edges, because the filter will read pixels from slightly outside the sprites' borders. In that case, you may want to turn the filter off.
+
+![An image showing the same sprite scaled with bilinear filter on and off](https://imgur.com/8mUvHxi.png)
+![An image showing the same sprite sheet scaled with bilinear filter on and off, and producing an artifact when on](https://imgur.com/n6nWt55.png)
 
 Each type of skin adds additional fields to the JSON object, which will be explained in their corresponding sections.
 
