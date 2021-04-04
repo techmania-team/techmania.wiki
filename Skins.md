@@ -68,6 +68,8 @@ Each value is a sprite sheet. Refer to the [Terminology](https://github.com/tech
 Most sprite sheets in a note skin contain an additional field called `scale`:
 * For `basic`, `chainHead`, `chainNode`, `dragHead`, `holdHead`, `repeatHead` and `repeat`, the sprites will be stretched to a square, whose side length is equal to `scale * lane height`. This is only visual, and has no effect on hitbox sizes.
 * For `chainPath`, `dragCurve`, `holdTrail`, `holdOngoingTrail`, `repeatHoldTrail` and `repeatPath`, the game will stretch the sprites in one dimension (horizontal, towards other notes, or in the curve's direction), so the sprite's size in that dimension is unaffected by `scale`. The size in the perpendicular dimension will be stretched to `scale * lane height`.
+* `holdTrailEnd` and `repeatHoldTrailEnd` do not contain a `scale` field.
+* If omitted, `scale` takes the default value of 1.
 
 # VFX skin
 # Combo skin
