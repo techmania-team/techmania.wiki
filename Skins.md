@@ -99,7 +99,7 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 
 ![An image demonstrating a repeat hold trail and its end](https://imgur.com/lNSPcJk.png)
 
-`dragCurve` sprites are stretched in a special way: the left half is stretched to form the curve's body, and the right half is left intact.
+`dragCurve` sprites are stretched in a special way: the left half is stretched to form the curve's body, and the right half is left intact to form the curve's end.
 
 ![An image demonstrating a drag curve being stretched in the left half](https://imgur.com/1wZbgA6.png)
 
