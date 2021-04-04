@@ -95,13 +95,17 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 
 ![An image demonstrating the scale of repeat head and repeat hold trail](https://imgur.com/m1EO3jo.png)
 
+`dragCurve` sprites are stretched in a special way: the left half is stretched to form the curve's body, and the right half is left intact to form the curve's end.
+
+![An image demonstrating a drag curve being stretched in the left half](https://imgur.com/1wZbgA6.png)
+
 `holdTrailEnd` and `repeatHoldTrailEnd` are images attached to the end of their respective hold trails, typically used for shadows and glows. They will be automatically scaled so that their height match the hold trail, while keeping the aspect ratio of the sprites unchanged.
 
 ![An image demonstrating a repeat hold trail and its end](https://imgur.com/lNSPcJk.png)
 
-`dragCurve` sprites are stretched in a special way: the left half is stretched to form the curve's body, and the right half is left intact to form the curve's end.
+`holdOngoingTrail` is the trail drawn over the portion of a hold note that the scanline has passed.
 
-![An image demonstrating a drag curve being stretched in the left half](https://imgur.com/1wZbgA6.png)
+![An image demonstrating a hold ongoing trail](https://imgur.com/WggMt3V.png)
 
 # VFX skin
 # Combo skin
