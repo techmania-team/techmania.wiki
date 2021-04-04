@@ -101,7 +101,7 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 
 `dragCurve` sprites are stretched in a special way: the left half is stretched to form the curve's body, and the right half is left intact.
 
-![An image demonstrating a drag curve being stretched in the left half](https://imgur.com/4ARX0fN.png)
+![An image demonstrating a drag curve being stretched in the left half](https://imgur.com/1wZbgA6.png)
 
 # VFX skin
 # Combo skin
