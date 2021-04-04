@@ -105,7 +105,7 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 
 `holdOngoingTrail` is the trail drawn over the portion of a hold note that the scanline has passed.
 
-![An image demonstrating a hold ongoing trail](https://imgur.com/WggMt3V.png)
+![An image demonstrating a hold ongoing trail](https://imgur.com/6Vib3rT.png)
 
 # VFX skin
 # Combo skin
