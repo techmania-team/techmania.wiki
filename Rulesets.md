@@ -1,4 +1,4 @@
-Applies to version: 0.3.1
+Applies to version: 0.4
 
 A ruleset is a collection of parameters that determine the difficulty of TECHMANIA. The game contains a built-in, default ruleset, but you can override it with a custom ruleset.
 
@@ -20,7 +20,7 @@ A ruleset is a collection of parameters that determine the difficulty of TECHMAN
     "breakThreshold": 0.3,
     "longNoteGracePeriod": 0.15,
 
-    "scanMargin": 0.04,
+    "scanMargin": 0.05,
     "hitboxWidth": 1.5,
     "chainHeadHitboxWidth": 1.5,
     "chainNodeHitboxWidth": 3,
@@ -42,7 +42,7 @@ A ruleset is a collection of parameters that determine the difficulty of TECHMAN
 }
 ```
 
-Note that these values are from the default ruleset as of 0.3.
+Note that these values are from the default ruleset as of 0.4.
 
 5. If done correctly, the next time you launch TECHMANIA, you should see "Custom ruleset active" on the bottom-right corner.
 6. Read about the parameters below and adjust them in `ruleset.json` to your liking. Make sure you write a comma after every line except the last parameter.
@@ -69,13 +69,13 @@ If it's `breakThreshold` seconds past a note's correct time and the game still r
 
 ## Hitbox sizes
 
-Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is by default 23% of a scan's height); all hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
+Hitbox is the area where a note receives touches and clicks. Hitbox sizes are in multiples of a lane's height (which is by default 22.5% of a scan's height); all hitboxes have a height of 1. During gameplay, you can press F5 to show/hide the hitboxes.
 
 ![An example showing notes at different hitbox widths.](https://imgur.com/04e8IG6.png)
 
 Notes that involve dragging (chain, drag) are harder to hit correctly than other notes, so they receive special rules. `chainHeadHitboxWidth` and `chainNodeHitboxWidth` define the hitbox width of chain heads and chain nodes, respectively. Drag notes have normal hitboxes at rest, but once the player starts dragging, the hitbox size changes to `ongoingDragHitboxWidth` and `ongoingDragHitboxHeight`.
 
-**(NEW in 0.3.1)** The game leaves a margin at the top and bottom of each scan in order to distinguish notes in the top and bottom scans more clearly. The height of this margin is `scanMargin` of a scan's height on each side. By default, the margin is 4% on each side, meaning the 4 lanes take up a total of 92% of a scan's height.
+The game leaves a margin at the top and bottom of each scan in order to distinguish notes in the top and bottom scans more clearly. The height of this margin is `scanMargin` of a scan's height on each side. By default, the margin is 5% on each side, meaning the 4 lanes take up a total of 90% of a scan's height.
 
 ## HP
 
@@ -83,9 +83,9 @@ Notes that involve dragging (chain, drag) are harder to hit correctly than other
 
 The player starts with `maxHp` points of HP, each MISS or BREAK decreases HP by `hpLoss` points, and other judgements increase HP by `hpRecovery` points.
 
-**(NEW in 0.3)** When Fever is active, each MISS or BREAK decreases HP by `hpLossDuringFever` points, and other judgements increase HP by `hpRecoveryDuringFever` points.
+When Fever is active, each MISS or BREAK decreases HP by `hpLossDuringFever` points, and other judgements increase HP by `hpRecoveryDuringFever` points.
 
-## **(NEW in 0.3)** Score and combo bonus
+## Score and combo bonus
 
 Each note adds to the score based on its judgement:
 
@@ -111,7 +111,7 @@ If `comboBonus` is `false`, `R-MAX total` is 300,000 points, and there is no Com
 
 In both cases, the maximum possible score is 300,000.
 
-## **(NEW in 0.3)** Fever accumulation
+## Fever accumulation
 
 Each Rainbow MAX or MAX increases Fever by `(Fever coefficient) / (number of notes)`. A full Fever bar corresponds to 1. The value of Fever coefficient depends on the `constantFeverCoefficient` parameter, which again can be `true` or `false`:
 
@@ -122,7 +122,7 @@ A MISS will decrease the current Fever by 25%; a BREAK by 50%.
 
 Once activated, Fever lasts 10 seconds.
 
-## **(NEW in 0.3)** Fever bonus
+## Fever bonus
 
 When Fever is active, MAX, COOL and GOOD judgements will receive `feverBonusOnMax`, `feverBonusOnCool`, `feverBonusOnGood` points in Fever bonus, respectively.
 
