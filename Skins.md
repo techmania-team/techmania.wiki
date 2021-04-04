@@ -52,6 +52,15 @@ In this example, the first row contains tiles #0, #1, #2 and #3, the second row 
 ![An image showing the same sprite scaled with bilinear filter on and off](https://imgur.com/8mUvHxi.png)
 ![An image showing the same sprite sheet scaled with bilinear filter on and off, and producing an artifact when on](https://imgur.com/n6nWt55.png)
 
+All fields other than `filename` are optional, and will take the following default values if you omit them:
+* `rows`: 1
+* `columns`: 1
+* `firstIndex`: 0
+* `lastIndex`: 0
+* `bilinearFilter`: true
+
+This means if you write a filename and nothing else, TECHMANIA will load the entire image as one sprite.
+
 Each type of skin adds additional fields to the JSON object, which will be explained in their corresponding sections.
 
 # Note skin
