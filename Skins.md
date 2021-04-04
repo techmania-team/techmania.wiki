@@ -36,3 +36,9 @@ For each sprite sheet, you need to write a JSON object to describe it to TECHMAN
 This example means, the file `sprite sheet.png` contains 3 rows and 4 columns of tiles, and tiles from #1 to #10 contain sprites. Tile indices start from 0, so the first row contains tiles #0, #1, #2 and #3, the second row contains #4, #5, #6 and #7, and the third row contains #8, #9, #10 and #11. Values of `rows`, `columns`, `firstIndex` and `lastIndex` are all integers, so do not write quotation marks around them.
 
 If a sprite sheet contains only 1 sprite in its only tile, you can omit all fields other than the filename, and the JSON object will look like `{ "filename": "single sprite.png" }`.
+
+Each type of skin adds additional fields to the JSON object, which will be explained in their corresponding sections.
+
+# Note skin
+# VFX skin
+# Combo skin
