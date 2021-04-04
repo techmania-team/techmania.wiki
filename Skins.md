@@ -39,6 +39,35 @@ If a sprite sheet contains only 1 sprite in its only tile, you can omit all fiel
 
 Each type of skin adds additional fields to the JSON object, which will be explained in their corresponding sections.
 
+TODO: bilinearFilter
+
 # Note skin
+The `skin.json` file in a note skin follows the following format:
+```
+{
+  "version": "1",
+  "basic": <basic note>,
+  "chainHead": <chain head>,
+  "chainNode": <chain node>,
+  "chainPath": <chain path>,
+  "dragHead": <drag head>,
+  "dragCurve": <drag curve>,
+  "holdHead": <hold head>,
+  "holdTrail": <hold trail>,
+  "holdTrailEnd": <hold trail end>,
+  "holdOngoingTrail": <hold ongoing trail>,
+  "repeatHead": <repeat head>,
+  "repeat": <repeat>,
+  "repeatHoldTrail": <repeat hold trail>,
+  "repeatHoldTrailEnd": <repeat hold trail end>,
+  "repeatPath": <repeat path>
+}
+```
+Each value is a sprite sheet. Refer to the [Terminology](https://github.com/techmania-team/techmania/wiki/Terminology) page for the meaning of most fields.
+
+Most sprite sheets in a note skin contain an additional field called `scale`:
+* For `basic`, `chainHead`, `chainNode`, `dragHead`, `holdHead`, `repeatHead` and `repeat`, the sprites will be stretched to a square, whose side length is equal to `scale * lane height`. This is only visual, and has no effect on hitbox sizes.
+* For `chainPath`, `dragCurve`, `holdTrail`, `holdOngoingTrail`, `repeatHoldTrail` and `repeatPath`, the game will stretch the sprites in one dimension (horizontal, towards other notes, or in the curve's direction), so the sprite's size in that dimension is unaffected. The size in the perpendicular dimension will be stretched to `scale * lane height`.
+
 # VFX skin
 # Combo skin
