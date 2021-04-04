@@ -23,7 +23,19 @@ Not all tiles in a sprite sheet must contain a sprite. It's okay to leave a few 
 
 ![A sprite sheet with empty tiles at the beginning and end](https://imgur.com/QY62oea.png)
 
-For each sprite sheet, you need to write a JSON object to describe it to TECHMANIA, including the number of tiles and which of them contain sprites. For example, a JSON object that describes the sprite sheet just above will look like:
+For each sprite sheet, you need to write an accompanying JSON object to describe it to TECHMANIA, which looks like:
+```
+{
+  "filename": <filename>,
+  "rows": <rows of tiles>,
+  "columns": <columns of tiles>,
+  "firstIndex": <index of the first tile that contains a sprite>,
+  "lastIndex": <index of the last tile that contains a sprite>,
+  "bilinearFilter": <true or false>
+}
+```
+
+Tiles are indexed in row-major order, and start from 0. For example, the JSON object that describes the 2nd sprite sheet above may look like:
 ```
 {
   "filename": "sprite sheet.png",
@@ -33,13 +45,11 @@ For each sprite sheet, you need to write a JSON object to describe it to TECHMAN
   "lastIndex": 10
 }
 ```
-This example means, the file `sprite sheet.png` contains 3 rows and 4 columns of tiles, and tiles from #1 to #10 contain sprites. Tile indices start from 0, so the first row contains tiles #0, #1, #2 and #3, the second row contains #4, #5, #6 and #7, and the third row contains #8, #9, #10 and #11. Values of `rows`, `columns`, `firstIndex` and `lastIndex` are all integers, so do not write quotation marks around them.
+In this example, the first row contains tiles #0, #1, #2 and #3, the second row contains #4, #5, #6 and #7, and the third row contains #8, #9, #10 and #11. The tiles containing sprites are #1 to #10.
 
-If a sprite sheet contains only 1 sprite in its only tile, you can omit all fields other than the filename, and the JSON object will look like `{ "filename": "single sprite.png" }`.
+`bilinearFilter` tells the game whether to apply bilinear filter when scaling the sprites to different sizes. This filter makes the scaled image smoother, but may produce artifacts at the edges, especially if sprites are not transparent at the edges. In that case, you may want to turn it off.
 
 Each type of skin adds additional fields to the JSON object, which will be explained in their corresponding sections.
-
-TODO: bilinearFilter
 
 # Note skin
 The `skin.json` file in a note skin follows the following format:
