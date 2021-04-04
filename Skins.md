@@ -95,3 +95,17 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 
 # VFX skin
 # Combo skin
+# Reloading skins
+
+By default, TECHMANIA only loads skins when:
+* Starting up
+* The player changes skins in the select skin menu
+
+In the select skin menu, there's an option to reload the skins each time you load a pattern. This may be useful for making and testing new skins, but it increases load time, so remember to turn it off after you complete your skin.
+
+# JSON tips
+
+Keep the following in mind when writing JSON:
+* All field names require quotation marks.
+* Values only require quotation marks if they are strings (for skins, only the `filename` fields are strings).
+* If there are multiple fields and values between a pair of `[]` or `{}`, write commas after each value except for the last one.
