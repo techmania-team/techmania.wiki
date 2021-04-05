@@ -88,8 +88,8 @@ The `skin.json` file in a note skin follows the following format:
 Each value is a sprite sheet. Refer to the [Terminology](https://github.com/techmania-team/techmania/wiki/Terminology) page for the meaning of most fields.
 
 Most sprite sheets in a note skin contain an additional field called `scale`:
-* For `basic`, `chainHead`, `chainNode`, `dragHead`, `holdHead`, `repeatHead` and `repeat`, the sprites will be stretched to a square, whose side length is equal to `scale * lane height`. This is only visual, and has no effect on hitbox sizes.
-* For `chainPath`, `dragCurve`, `holdTrail`, `holdOngoingTrail`, `repeatHoldTrail` and `repeatPath`, the game will stretch the sprites in one dimension (horizontal, towards other notes, or in the curve's direction), so the sprite's size in that dimension is unaffected by `scale`. The size in the perpendicular dimension will be stretched to `scale * lane height`.
+* For `basic`, `chainHead`, `chainNode`, `dragHead`, `holdHead`, `repeatHead` and `repeat`, the sprites will be scaled to a square, whose side length is equal to `scale * lane height`. This is only visual, and has no effect on hitbox sizes.
+* For `chainPath`, `dragCurve`, `holdTrail`, `holdOngoingTrail`, `repeatHoldTrail` and `repeatPath`, the game will stretch the sprites in one dimension (horizontal, towards other notes, or in the curve's direction) according to the pattern, so the sprite's size in that dimension is unaffected by `scale`. The size in the perpendicular dimension will be scaled to `scale * lane height`.
 * `holdTrailEnd` and `repeatHoldTrailEnd` do not contain a `scale` field.
 * If omitted, `scale` takes the default value of 1.
 
@@ -134,7 +134,7 @@ The `skin.json` file in a VFX skin follows the following format:
 In a VFX skin, each effect (except for Fever overlay) is drawn in multiple layers, each layer being one sprite sheet. The layers will be drawn in the order of their definition, so the last layer in the list will show up at the top. You cannot omit the `[]` even when there is only 0 or 1 layers in an effect.
 
 Each sprite sheet in a VFX skin contains 3 additional fields:
-* `scale`, which determines the size of the VFX. All sprites will be stretched so that their heights are equal to `scale * lane height`, while keeping the aspect ratios unchanged. If omitted, default value is 1.
+* `scale`, which determines the size of the VFX. All sprites will be scaled so that their heights are equal to `scale * lane height`, while keeping the aspect ratios unchanged. If omitted, default value is 1.
 * `speed`, which determines the speed of the animations, in multiples of 60 frames per second. For example, `"speed": 0.5` means a VFX will play at 30 frames per second. If omitted, default value is 1.
 * `additiveShader`, which tells TECHMANIA whether to draw the sprites with an additive shader. This will cause the colors of a layer to be added to the layers below it, instead of replace the layers below it. If omitted, default value is `false`.
 
@@ -173,6 +173,18 @@ The `skin.json` file in a VFX skin follows the following format:
   "goodDigits": [<digit 0>, <digit 1>, ..., <digit 9>] 
 }
 ```
+
+Each judgement and digit is a sprite sheet. Each sprite sheet in a combo skin contains an additional field called `speed`, which has the same meaning as in VFX skin.
+
+The combo text contains 3 parts: the judgement, some horizontal space, and up to 4 digits that show the current combo. If the judgement is MISS or BREAK, the space and digits are not shown; otherwise, the digits are taken from the list that matches the judgement.
+
+The following diagram shows the meaning of `distanceToNote`, `height` and `spaceBetweenJudgementAndCombo`:
+
+![An image showing the meaning of distanceToNote, height and spaceBetweenJudgementAndCombo](https://imgur.com/J3VP1qF.png)
+
+All 3 numbers are in integer pixels. As a reference, the game window's height is always 1080 pixels regardless of resolution. All sprites in the combo text will be scaled so that their heights are equal to `height`, while keeping their aspect ratios unchanged.
+
+While each judgement and combo digit may play animations of their own, the game also plays a built-in animation on the entire combo text as a whole, including a fade-in, a fade-out and scaling. Currently this animation cannot be customized.
 
 # Reloading skins
 
