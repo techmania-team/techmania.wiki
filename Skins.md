@@ -107,7 +107,51 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 
 ![An image demonstrating a hold ongoing trail](https://imgur.com/6Vib3rT.png)
 
+All animations will play at a speed of one cycle per beat, and the 1st sprites in each sprite sheet will be the ones shown at whole beats.
+
 # VFX skin
+
+The `skin.json` file in a VFX skin follows the following format:
+```
+{
+  "version": "1",
+  "feverOverlay": <fever overlay>,
+  "basicMax": [<layer 0>, <layer 1>, ..., <layer n>],
+  "basicCool": [<layer 0>, <layer 1>, ..., <layer n>],
+  "basicGood": [<layer 0>, <layer 1>, ..., <layer n>],
+  "dragOngoing": [<layer 0>, <layer 1>, ..., <layer n>],
+  "dragComplete": [<layer 0>, <layer 1>, ..., <layer n>],
+  "holdOngoingHead": [<layer 0>, <layer 1>, ..., <layer n>],
+  "holdOngoingTrail": [<layer 0>, <layer 1>, ..., <layer n>],
+  "holdComplete": [<layer 0>, <layer 1>, ..., <layer n>],
+  "repeatHead": [<layer 0>, <layer 1>, ..., <layer n>],
+  "repeatNote": [<layer 0>, <layer 1>, ..., <layer n>],
+  "repeatHoldOngoingHead": [<layer 0>, <layer 1>, ..., <layer n>],
+  "repeatHoldOngoingTrail": [<layer 0>, <layer 1>, ..., <layer n>],
+  "repeatHoldComplete": [<layer 0>, <layer 1>, ..., <layer n>]
+}
+```
+
+In a VFX skin, each effect (except for Fever overlay) is drawn in multiple layers, each layer being one sprite sheet. The layers will be drawn in the order of their definition, so the last layer in the list will show up at the top.
+
+Each sprite sheet in a VFX skin contains 3 additional fields:
+* `scale`, which determines the size of the VFX. All sprites will be stretched so that their heights are equal to `scale * lane height`, while keeping the aspect ratios unchanged. If omitted, default value is 1.
+* `speed`, which determines the speed of the animations, in multiples of 60 frames per second. For example, `"speed": 0.5` means a VFX will play at 30 frames per second. If omitted, default value is 1.
+* `additiveShader`, which tells TECHMANIA whether to draw the sprites with an additive shader. This will cause the colors of a layer to be added to the layers below it, instead of replace the layers below it. If omitted, default value is `false`.
+
+TODO: additive shader example
+
+An explanation of what each effect is:
+* `feverOverlay`: an overlay drawn on certain notes when Fever is active.
+* `basicMax` / `basicCool` / `basicGood`: effects drawn when basic notes or chain notes are played with MAX / COOL / GOOD judgements.
+* `dragOngoing`: an effect drawn at the note head while a drag note is being played.
+* `dragComplete`: an effect drawn at the end of the curve when a drag note is completed.
+* `holdOngoingHead` / `holdOngoingTrail`: effects drawn at the note head / scanline while a hold note is being played.
+* `holdComplete`: an effect drawn at the end of the trail when a hold note is completed.
+* `repeatHead` / `repeatNote`: effects drawn at the repeat head / repeat note when a repeat note is played.
+* `repeatHoldOngoingHead` / `repeatHoldOngoingTrail`: effects drawn at the note head / scanline while a repeat hold note is being played.
+* `repeatHoldComplete`: an effect drawn at the end of the trail when a repeat hold note is completed.
+
 # Combo skin
 # Reloading skins
 
