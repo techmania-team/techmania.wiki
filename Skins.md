@@ -110,7 +110,6 @@ Most sprite sheets in a note skin contain an additional field called `scale`:
 All animations will play at a speed of one cycle per beat, and the 1st sprites in each sprite sheet will be the ones shown at whole beats.
 
 # VFX skin
-
 The `skin.json` file in a VFX skin follows the following format:
 ```
 {
@@ -132,7 +131,7 @@ The `skin.json` file in a VFX skin follows the following format:
 }
 ```
 
-In a VFX skin, each effect (except for Fever overlay) is drawn in multiple layers, each layer being one sprite sheet. The layers will be drawn in the order of their definition, so the last layer in the list will show up at the top.
+In a VFX skin, each effect (except for Fever overlay) is drawn in multiple layers, each layer being one sprite sheet. The layers will be drawn in the order of their definition, so the last layer in the list will show up at the top. You cannot omit the `[]` even when there is only 0 or 1 layers in an effect.
 
 Each sprite sheet in a VFX skin contains 3 additional fields:
 * `scale`, which determines the size of the VFX. All sprites will be stretched so that their heights are equal to `scale * lane height`, while keeping the aspect ratios unchanged. If omitted, default value is 1.
@@ -153,6 +152,28 @@ An explanation of what each effect is, and whether the animations loop:
 * `repeatHoldComplete`: a one-shot effect drawn at the end of the trail when a repeat hold note is completed.
 
 # Combo skin
+The `skin.json` file in a VFX skin follows the following format:
+```
+{
+  "version": "1",
+  "distanceToNote": <distance to note>,
+  "height": <height>,
+  "spaceBetweenJudgementAndCombo": <space between judgement and combo>,
+  "feverMaxJudgement": <Fever MAX judgement>,
+  "rainbowMaxJudgement": <Rainbow MAX judgement>,
+  "maxJudgement": <MAX judgement>,
+  "coolJudgement": <COOL judgement>,
+  "goodJudgement": <GOOD judgement>,
+  "missJudgement": <MISS judgement>,
+  "breakJudgement": <BREAK judgement>,
+  "feverMaxDigits": [<digit 0>, <digit 1>, ..., <digit 9>],
+  "rainbowMaxDigits": [<digit 0>, <digit 1>, ..., <digit 9>],
+  "maxDigits": [<digit 0>, <digit 1>, ..., <digit 9>],
+  "coolDigits": [<digit 0>, <digit 1>, ..., <digit 9>],
+  "goodDigits": [<digit 0>, <digit 1>, ..., <digit 9>] 
+}
+```
+
 # Reloading skins
 
 By default, TECHMANIA only loads skins when:
