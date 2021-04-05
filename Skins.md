@@ -200,4 +200,4 @@ Keep the following in mind when writing JSON:
 * All field names require quotation marks.
 * Values only require quotation marks if they are strings (for skins, only the `filename` fields are strings).
 * If there are multiple fields and values between a pair of `[]` or `{}`, write commas after each value except for the last one.
-* Consider using a text editor meant for programming, such as Visual Studio Code, because they can warn you about JSON format errors.
+* Consider using a text editor meant for programming, such as Visual Studio Code, because they can spot and warn you about JSON format errors.
