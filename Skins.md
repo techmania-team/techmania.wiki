@@ -192,7 +192,7 @@ By default, TECHMANIA only loads skins when:
 * Starting up
 * The player changes skins in the select skin menu
 
-In the select skin menu, there's an option to reload the skins each time you load a pattern. This may be useful for making and testing new skins, but it increases load time, so remember to turn it off after you complete your skin.
+In the select skin menu, there's an option to also reload the skins each time you load a pattern. This may be useful for making and testing new skins, but it increases load time, so remember to turn it off after you complete your skin.
 
 # JSON tips
 
