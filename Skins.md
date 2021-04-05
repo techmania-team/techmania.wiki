@@ -152,7 +152,7 @@ An explanation of what each effect is, and whether the animations loop:
 * `repeatHoldComplete`: a one-shot effect drawn at the end of the trail when a repeat hold note is completed.
 
 # Combo skin
-The `skin.json` file in a VFX skin follows the following format:
+The `skin.json` file in a combo skin follows the following format:
 ```
 {
   "version": "1",
