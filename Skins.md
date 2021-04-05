@@ -139,18 +139,18 @@ Each sprite sheet in a VFX skin contains 3 additional fields:
 * `speed`, which determines the speed of the animations, in multiples of 60 frames per second. For example, `"speed": 0.5` means a VFX will play at 30 frames per second. If omitted, default value is 1.
 * `additiveShader`, which tells TECHMANIA whether to draw the sprites with an additive shader. This will cause the colors of a layer to be added to the layers below it, instead of replace the layers below it. If omitted, default value is `false`.
 
-TODO: additive shader example
+![An image demonstrating normal and additive shaders](https://imgur.com/oR6gHqA.png)
 
-An explanation of what each effect is:
-* `feverOverlay`: an overlay drawn on certain notes when Fever is active.
-* `basicMax` / `basicCool` / `basicGood`: effects drawn when basic notes or chain notes are played with MAX / COOL / GOOD judgements.
-* `dragOngoing`: an effect drawn at the note head while a drag note is being played.
-* `dragComplete`: an effect drawn at the end of the curve when a drag note is completed.
-* `holdOngoingHead` / `holdOngoingTrail`: effects drawn at the note head / scanline while a hold note is being played.
-* `holdComplete`: an effect drawn at the end of the trail when a hold note is completed.
-* `repeatHead` / `repeatNote`: effects drawn at the repeat head / repeat note when a repeat note is played.
-* `repeatHoldOngoingHead` / `repeatHoldOngoingTrail`: effects drawn at the note head / scanline while a repeat hold note is being played.
-* `repeatHoldComplete`: an effect drawn at the end of the trail when a repeat hold note is completed.
+An explanation of what each effect is, and whether the animations loop:
+* `feverOverlay`: a looping effect drawn on certain notes when Fever is active.
+* `basicMax` / `basicCool` / `basicGood`: one-shot effects drawn when basic notes or chain notes are played with MAX / COOL / GOOD judgements.
+* `dragOngoing`: a looping effect drawn at the note head while a drag note is being played.
+* `dragComplete`: a one-shot effect drawn at the end of the curve when a drag note is completed.
+* `holdOngoingHead` / `holdOngoingTrail`: looping effects drawn at the note head / scanline while a hold note is being played.
+* `holdComplete`: a one-shot effect drawn at the end of the trail when a hold note is completed.
+* `repeatHead` / `repeatNote`: one-shot effects drawn at the repeat head / repeat note when a repeat note is played.
+* `repeatHoldOngoingHead` / `repeatHoldOngoingTrail`: looping effects drawn at the note head / scanline while a repeat hold note is being played.
+* `repeatHoldComplete`: a one-shot effect drawn at the end of the trail when a repeat hold note is completed.
 
 # Combo skin
 # Reloading skins
