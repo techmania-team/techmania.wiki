@@ -1,7 +1,5 @@
 Applies to version: 0.4
 
-These should only be of significance to pattern authors.
-
 # Units of play
 ### Track
 A collection of different patterns on the same song. Equivalent to "song" or "beatmap" in other rhythm games.
